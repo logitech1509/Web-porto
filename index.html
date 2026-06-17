@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Logika Bijaksana — Portofolio Software Engineer</title>
+  <meta name="description" content="Portofolio Logika Bijaksana, pelajar jurusan Software Engineer. Proyek, sertifikat, dan skill di bidang teknologi & pemrograman." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<button id="themeToggle" class="theme-toggle">🌙</button>
+<div class="cursor-glow"></div>
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#hero" class="logo">LB<span>.</span></a>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#hero">Beranda</a></li>
+          <li><a href="#profile">Tentang</a></li>
+          <li><a href="#projects">Projek</a></li>
+          <li><a href="#certificates">Sertifikat</a></li>
+          <li><a href="#skills">Skill</a></li>
+          <li><a href="#contact">Kontak</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="hero-bg"></div>
+    <div class="container hero-content reveal">
+      <p class="hero-tag">Halo, perkenalkan</p>
+      <h1>Logika <span class="gradient-text">Bijaksana</span></h1>
+      <p class="hero-sub"><span class="badge">Pelajar</span> <span class="badge">Software Engineer</span></p>
+      <p class="hero-desc">
+  <span id="typing"></span>
+</p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">Lihat Projek</a>
+        <a href="#about" class="btn btn-ghost">Tentang Saya</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+    <!-- Profile -->
+  <section class="section" id="profile">
+    <div class="container">
+      <h2 class="section-title reveal">Profil</h2>
+
+      <div class="profile-card glass reveal">
+        <div class="profile-image">
+          <img src="profil.jpeg" alt="Foto Profil">
+        </div>
+
+        <div class="profile-content">
+          <h3>Logika Bijaksana</h3>
+          <p class="profile-role">Pelajar • Software Engineer</p>
+
+          <p>
+            Saya adalah pelajar yang memiliki minat besar dalam dunia teknologi,
+            khususnya pengembangan web, Internet of Things (IoT), dan Artificial Intelligence.
+            Saya senang menciptakan solusi digital yang modern, interaktif, dan bermanfaat.
+          </p>
+
+          <div class="profile-info">
+            <div><strong>Domisili:</strong> Indonesia</div>
+            <div><strong>Email:</strong> logika@example.com</div>
+            <div><strong>Status:</strong> Aktif Belajar</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="section" id="projects">
+    <div class="container">
+      <h2 class="section-title reveal">Projek</h2>
+      <div class="grid grid-2">
+        <article class="project-card glass reveal">
+          <div class="project-icon">🌱</div>
+          <h3>Smart Garden</h3>
+          <p>Sistem penyiraman otomatis berbasis Arduino dengan sensor kelembapan tanah untuk efisiensi perawatan tanaman.</p>
+          <div class="card-actions">
+        </article>
+        <article class="project-card glass reveal">
+          <div class="project-icon">🛍️</div>
+          <h3>Website untuk UMKM</h3>
+          <p>Website company profile responsif untuk membantu pelaku UMKM meningkatkan jangkauan pemasaran secara online.</p>
+          <div class="card-actions">
+      </div>
+    </div>
+  </section>
+
+  <!-- Certificates -->
+  <section class="section" id="certificates">
+    <div class="container">
+      <h2 class="section-title reveal">Sertifikat</h2>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass">
+            <h3>Juara 2 Olimpiade Sains Indonesia</h3>
+            <p>Cabang Informatika — kompetisi tingkat nasional di bidang logika & pemrograman.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass">
+            <h3>Pelatihan AI — Dicoding</h3>
+            <p>Mempelajari dasar-dasar Machine Learning dan implementasi Artificial Intelligence.</p>
+          </div>
+          <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass">
+            <h3>Sekolah Energi Berdikari</h3>
+            <p>Mempelajari & membuat projek tentang energi.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="section" id="skills">
+    <div class="container">
+      <h2 class="section-title reveal">Skill</h2>
+      <div class="skills">
+        <div class="skill reveal">
+          <div class="skill-head"><span>HTML</span><span>95%</span></div>
+          <div class="bar"><div class="fill" data-level="95"></div></div>
+        </div>
+        <div class="skill reveal">
+          <div class="skill-head"><span>CSS</span><span>90%</span></div>
+          <div class="bar"><div class="fill" data-level="90"></div></div>
+        </div>
+        <div class="skill reveal">
+          <div class="skill-head"><span>JavaScript</span><span>80%</span></div>
+          <div class="bar"><div class="fill" data-level="80"></div></div>
+        </div>
+        <div class="skill reveal">
+          <div class="skill-head"><span>C++</span><span>75%</span></div>
+          <div class="bar"><div class="fill" data-level="75"></div></div>
+        </div>
+        <div class="skill reveal">
+          <div class="skill-head"><span>Python</span><span>70%</span></div>
+          <div class="bar"><div class="fill" data-level="70"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+    <!-- Contact -->
+  <section class="section" id="contact">
+    <div class="container">
+      <h2 class="section-title reveal">Kontak</h2>
+
+      <div class="contact-card glass reveal">
+        <div class="contact-info">
+          <h3>Mari Terhubung 🚀</h3>
+          <p>
+            Saya terbuka untuk diskusi, kolaborasi projek,
+            maupun peluang belajar dan pengembangan teknologi.
+          </p>
+
+          <div class="contact-list">
+            <p>📧 Email: logika@example.com</p>
+            <p>📱 WhatsApp: +62 812-3456-7890</p>
+            <p>📍 Indonesia</p>
+          </div>
+
+          <div class="social-links">
+            <a href="#">Instagram</a>
+            <a href="#">GitHub</a>
+            <a href="#">LinkedIn</a>
+          </div>
+        </div>
+
+        <form class="contact-form">
+          <input type="text" placeholder="Nama Anda" required />
+          <input type="email" placeholder="Email Anda" required />
+          <textarea rows="5" placeholder="Pesan Anda..." required></textarea>
+
+          <button type="submit" class="btn btn-primary">
+            Kirim Pesan
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Logika Bijaksana. All rights reserved.</p>
+    </div>
+  </footer>
+
+  
+  <script src="script.js"></script>
+</body>
+</html>
